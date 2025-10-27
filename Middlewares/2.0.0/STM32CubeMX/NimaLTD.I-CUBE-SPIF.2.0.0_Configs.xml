@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<IP xmlns="http://mcd.rou.st.com/modules.php?name=mcu" xmlns:ns0="http://www.w3.org/2001/XMLSchema-instance" DBVersion="V4.0" Name="I-CUBE-SPIF" RootFolder="Packs/NimaLTD/I-CUBE-SPIF/2.0.0/" Version="2.0.0" ns0:schemaLocation="http://mcd.rou.st.com/modules.php?name=mcu ../../../../../../../doc/V4/Development/Specifications/db/thirdPartyDb.xsd">
+    <RefConfig Name="DriverJjSPIF">
+        <Component Name="Driver:SPIF:$DriverJjSPIF"/>
+        <ConfigFile Name="DriverJjSPIF_conf"/>
+    </RefConfig>
+    <RefConfigFile Added="true" Name="DriverJjSPIF_conf" Template="default_conf.ftl">
+        <File Category="header" Condition="all" Name="./NimaLTD.I-CUBE-SPIF_conf.h"/>
+        <Argument AddressOf="false" Comment="SPIF_DEBUG" GenericType="simple" Name="SPIF_DEBUG" OptimizationCondition="equal"/>
+        <Argument AddressOf="false" Comment="SPIF_PLATFORM" GenericType="simple" Name="SPIF_PLATFORM" OptimizationCondition="equal"/>
+        <Argument AddressOf="false" Comment="SPIF_CMSIS_RTOS" GenericType="simple" Name="SPIF_CMSIS_RTOS" OptimizationCondition="equal"/>
+    </RefConfigFile>
+    <RefComponent Cclass="Driver" Cgroup="SPIF" Cversion="1Gg0Gg0">
+        <File Category="source" Condition="" Name="Middlewares/Third_Party/SPIF/spif.c"/>
+        <File Category="header" Condition="" Name="Middlewares/Third_Party/SPIF/spif.h"/>
+    </RefComponent>
+</IP>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="ISO-8859-1" standalone="no"?>
+<Packages DBVersion="2.0">
+    <ThirdParties>
+        <ThirdParty Name="I-CUBE-SPIF" Vendor="NimaLTD">
+            <ShortDescription>SPI Flash Driver for STM32</ShortDescription>
+            <PackDescription InstallPath="C:\Users\dinhkhanhdang\STM32Cube\Repository\Packs\NimaLTD\I-CUBE-SPIF\2.0.0" Release="2.0.0" ReleaseUrl="https://github.com/nimaltd/STM32-PACK/raw/main/SPIF/NimaLTD.I-CUBE-SPIF.2.0.0.pack" Status="New">
+                <Note Release="&#10;Release information :&#10;- Rewrite Again&#10;- STM32CubeMx Pack"/>
+            </PackDescription>
+        </ThirdParty>
+    </ThirdParties>
+</Packages>

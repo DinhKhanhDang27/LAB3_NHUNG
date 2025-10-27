@@ -1,0 +1,3 @@
+../Core/Src/flash_user.c:4:5:FLASH_Write	56	static
+../Core/Src/flash_user.c:31:5:FLASH_Read	32	static
+../Core/Src/flash_user.c:44:5:FLASH_Erase	32	static
